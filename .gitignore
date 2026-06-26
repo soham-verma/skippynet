@@ -1,0 +1,13 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Build output
+dist/
+*.zip
+
+# Temp / scratch files
+zirCFVit

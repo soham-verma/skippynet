@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SkippyNet</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="header">
+    <img src="icons/icon48.png" alt="" class="logo" />
+    <div class="brand">
+      <span class="name">SkippyNet</span>
+      <span class="tagline">Netflix, but faster</span>
+    </div>
+    <div id="activeBadge" class="badge badge--inactive" title="Active on this tab">●</div>
+  </div>
+
+  <ul class="toggle-list">
+    <li>
+      <label class="toggle-row" for="skipIntro">
+        <span class="toggle-label">
+          <span class="emoji">⏭</span>
+          <span>Skip Intro</span>
+        </span>
+        <div class="switch">
+          <input type="checkbox" id="skipIntro" />
+          <span class="slider"></span>
+        </div>
+      </label>
+    </li>
+    <li>
+      <label class="toggle-row" for="skipRecap">
+        <span class="toggle-label">
+          <span class="emoji">⏩</span>
+          <span>Skip Recap</span>
+        </span>
+        <div class="switch">
+          <input type="checkbox" id="skipRecap" />
+          <span class="slider"></span>
+        </div>
+      </label>
+    </li>
+    <li>
+      <label class="toggle-row" for="skipOutro">
+        <span class="toggle-label">
+          <span class="emoji">🎬</span>
+          <span>Skip Credits / Outro</span>
+        </span>
+        <div class="switch">
+          <input type="checkbox" id="skipOutro" />
+          <span class="slider"></span>
+        </div>
+      </label>
+    </li>
+    <li>
+      <label class="toggle-row" for="nextEpisode">
+        <span class="toggle-label">
+          <span class="emoji">▶️</span>
+          <span>Auto Next Episode</span>
+        </span>
+        <div class="switch">
+          <input type="checkbox" id="nextEpisode" />
+          <span class="slider"></span>
+        </div>
+      </label>
+    </li>
+    <li>
+      <label class="toggle-row" for="stillWatching">
+        <span class="toggle-label">
+          <span class="emoji">👀</span>
+          <span>Dismiss "Still Watching?"</span>
+        </span>
+        <div class="switch">
+          <input type="checkbox" id="stillWatching" />
+          <span class="slider"></span>
+        </div>
+      </label>
+    </li>
+  </ul>
+
+  <div class="footer">
+    <span id="status" class="status"></span>
+    <div class="footer-links">
+      <a href="https://sohamverma.com/skippynet" target="_blank" rel="noopener noreferrer">Website</a>
+      <span class="sep">·</span>
+      <a href="https://sohamverma.com/skippynet#privacy" target="_blank" rel="noopener noreferrer">Privacy</a>
+      <span class="sep">·</span>
+      <span id="version" class="version"></span>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
